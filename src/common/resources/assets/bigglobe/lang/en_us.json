@@ -142,6 +142,9 @@
 	"block.bigglobe.magenta_red_aura_infused_void_cloud": "Magenta Red Aura-Infused Void Cloud",
 	"block.bigglobe.omni_aura_infused_void_cloud": "Omni-Aura-Infused Void Cloud",
 
+	"block.minecraft.stick": "Stick",
+	"block.minecraft.flint": "Flint",
+
 	"biome.bigglobe.ashen_wastes": "Ashen Wastes",
 	"biome.bigglobe.beach": "Beach",
 	"biome.bigglobe.cherry_forest": "Cherry Forest",
